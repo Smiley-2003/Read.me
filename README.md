@@ -1,4 +1,4 @@
-# Read.me
+
 # 📊 Solid GitHub Dashboard — By Naina Mogha
 
 ![GitHub stars](https://img.shields.io/github/stars/Smiley-2003/Solid-GitHub-Dashboard?style=social)
